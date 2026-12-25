@@ -1,0 +1,11 @@
+nama: skenario_gempa_seismik_mitigasi
+ny: 50
+nx: 90
+dx: 1000.0
+dy: 1000.0
+steps: 120
+record_every: 6
+fps: 8
+amplitude: 3.0
+sigma: 4.0
+x0_frac: 0.78
