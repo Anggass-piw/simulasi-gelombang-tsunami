@@ -1,6 +1,12 @@
 # simulasi-gelombang-tsunami
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Bencana%20%26%20Kebencanaan-F97316?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Simulasi numerik 2D shallow water equations untuk propagasi gelombang tsunami di atas batimetri sintetis, dengan sponge layer dan animasi GIF.
+
+![Preview simulasi-gelombang-tsunami](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -38,3 +44,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
